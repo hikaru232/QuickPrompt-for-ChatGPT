@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickPrompt</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="logo">⚡ QuickPrompt</h1>
+      <div class="header-actions">
+        <button id="add-btn" class="icon-btn" title="Add Prompt">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+        </button>
+        <button id="settings-btn" class="icon-btn" title="Settings">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path
+              d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83">
+            </path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Search -->
+    <div class="search-container">
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input type="text" id="search-input" data-i18n="searchPlaceholder" data-i18n-attr="placeholder"
+        placeholder="Search prompts...">
+    </div>
+
+    <!-- Prompt List -->
+    <div id="prompt-list" class="prompt-list">
+      <!-- Prompts will be rendered here -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="empty-state hidden">
+      <div class="empty-icon">📝</div>
+      <p data-i18n="noPromptsYet">No prompts yet. Click + to add one!</p>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="edit-modal" class="modal hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modal-title" data-i18n="addPrompt">Add New Prompt</h2>
+          <button id="modal-close" class="icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <form id="prompt-form">
+          <div class="form-group">
+            <label for="prompt-title" data-i18n="title">Title</label>
+            <input type="text" id="prompt-title" maxlength="50">
+          </div>
+          <div class="form-group">
+            <label for="prompt-content" data-i18n="content">Content</label>
+            <textarea id="prompt-content" required rows="5"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="prompt-shortcut" data-i18n="shortcut">Shortcut (optional)</label>
+            <input type="text" id="prompt-shortcut" maxlength="10" placeholder="e.g., p1, email">
+          </div>
+          <div class="form-actions">
+            <button type="button" id="cancel-btn" class="btn btn-secondary" data-i18n="cancel">Cancel</button>
+            <button type="submit" class="btn btn-primary" data-i18n="save">Save</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Settings Panel -->
+    <div id="settings-panel" class="settings-panel hidden">
+      <div class="settings-header">
+        <h2 data-i18n="settings">Settings</h2>
+        <button id="settings-close" class="icon-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="settings-content">
+        <div class="setting-item">
+          <label data-i18n="language">Language</label>
+          <select id="setting-language">
+            <option value="auto">Auto</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+          </select>
+        </div>
+        <div class="setting-item">
+          <label data-i18n="theme">Theme</label>
+          <select id="setting-theme">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </div>
+        <div class="setting-item">
+          <label>Sort By</label>
+          <select id="setting-sort">
+            <option value="usage">Most Used</option>
+            <option value="recent">Recently Used</option>
+            <option value="alphabetical">Alphabetical</option>
+          </select>
+        </div>
+      </div>
+      <div class="settings-footer">
+        <a href="https://buymeacoffee.com/efficiateenv" target="_blank" class="donate-link" data-i18n="donate">
+          Support Development ☕
+        </a>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span class="shortcuts-hint">
+        <kbd>Alt</kbd>+<kbd>P</kbd> | <kbd>Alt</kbd>+<kbd>O</kbd> | <kbd>Alt</kbd>+<kbd>I</kbd>
+      </span>
+    </footer>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+
+</html>

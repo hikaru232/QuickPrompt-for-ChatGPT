@@ -1,0 +1,70 @@
+{
+    "extName": {
+        "message": "QuickPrompt for ChatGPT"
+    },
+    "extDescription": {
+        "message": "お気に入りのプロンプトを保存してChatGPTに即挿入"
+    },
+    "cmdOpenPopup": {
+        "message": "QuickPromptポップアップを開く"
+    },
+    "cmdTogglePanel": {
+        "message": "QuickPromptパネルの表示切替"
+    },
+    "searchPlaceholder": {
+        "message": "プロンプトを検索..."
+    },
+    "addPrompt": {
+        "message": "新規プロンプト"
+    },
+    "editPrompt": {
+        "message": "プロンプトを編集"
+    },
+    "deletePrompt": {
+        "message": "プロンプトを削除"
+    },
+    "confirmDelete": {
+        "message": "このプロンプトを削除しますか？"
+    },
+    "promptInserted": {
+        "message": "プロンプトを挿入しました！"
+    },
+    "noPromptsYet": {
+        "message": "プロンプトがありません。+をクリックして追加！"
+    },
+    "settings": {
+        "message": "設定"
+    },
+    "language": {
+        "message": "言語"
+    },
+    "theme": {
+        "message": "テーマ"
+    },
+    "donate": {
+        "message": "開発支援はこちら ☕"
+    },
+    "save": {
+        "message": "保存"
+    },
+    "cancel": {
+        "message": "キャンセル"
+    },
+    "title": {
+        "message": "タイトル"
+    },
+    "content": {
+        "message": "内容"
+    },
+    "shortcut": {
+        "message": "ショートカット"
+    },
+    "usageCount": {
+        "message": "$COUNT$回使用",
+        "placeholders": {
+            "COUNT": {
+                "content": "$1"
+            }
+        }
+    }
+}

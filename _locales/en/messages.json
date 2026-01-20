@@ -1,0 +1,70 @@
+{
+    "extName": {
+        "message": "QuickPrompt for ChatGPT"
+    },
+    "extDescription": {
+        "message": "Save and instantly insert your favorite prompts into ChatGPT"
+    },
+    "cmdOpenPopup": {
+        "message": "Open QuickPrompt popup"
+    },
+    "cmdTogglePanel": {
+        "message": "Toggle QuickPrompt panel"
+    },
+    "searchPlaceholder": {
+        "message": "Search prompts..."
+    },
+    "addPrompt": {
+        "message": "Add New Prompt"
+    },
+    "editPrompt": {
+        "message": "Edit Prompt"
+    },
+    "deletePrompt": {
+        "message": "Delete Prompt"
+    },
+    "confirmDelete": {
+        "message": "Are you sure you want to delete this prompt?"
+    },
+    "promptInserted": {
+        "message": "Prompt inserted!"
+    },
+    "noPromptsYet": {
+        "message": "No prompts yet. Click + to add one!"
+    },
+    "settings": {
+        "message": "Settings"
+    },
+    "language": {
+        "message": "Language"
+    },
+    "theme": {
+        "message": "Theme"
+    },
+    "donate": {
+        "message": "Support Development ☕"
+    },
+    "save": {
+        "message": "Save"
+    },
+    "cancel": {
+        "message": "Cancel"
+    },
+    "title": {
+        "message": "Title"
+    },
+    "content": {
+        "message": "Content"
+    },
+    "shortcut": {
+        "message": "Shortcut"
+    },
+    "usageCount": {
+        "message": "Used $COUNT$ times",
+        "placeholders": {
+            "COUNT": {
+                "content": "$1"
+            }
+        }
+    }
+}

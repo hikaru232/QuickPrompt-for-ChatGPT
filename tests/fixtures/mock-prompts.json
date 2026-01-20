@@ -1,0 +1,61 @@
+{
+    "prompts": [
+        {
+            "id": "mock-prompt-1",
+            "title": "Code Review Request",
+            "content": "Please review the following code for best practices, potential bugs, and performance improvements:\n\n```\n[paste code here]\n```",
+            "shortcut": "review",
+            "usageCount": 15,
+            "lastUsedAt": 1705123456789,
+            "createdAt": 1704000000000,
+            "updatedAt": 1705000000000
+        },
+        {
+            "id": "mock-prompt-2",
+            "title": "Explain Like I'm 5",
+            "content": "Please explain the following concept in simple terms that a 5-year-old could understand:\n\n[topic]",
+            "shortcut": "eli5",
+            "usageCount": 8,
+            "lastUsedAt": 1705100000000,
+            "createdAt": 1704100000000,
+            "updatedAt": 1704500000000
+        },
+        {
+            "id": "mock-prompt-3",
+            "title": "Bug Fix Helper",
+            "content": "I'm encountering the following error:\n\n```\n[error message]\n```\n\nHere's my code:\n\n```\n[code]\n```\n\nPlease help me identify and fix the bug.",
+            "shortcut": "bug",
+            "usageCount": 25,
+            "lastUsedAt": 1705200000000,
+            "createdAt": 1703900000000,
+            "updatedAt": 1705100000000
+        },
+        {
+            "id": "mock-prompt-4",
+            "title": "Summarize Text",
+            "content": "Please summarize the following text in 3-5 bullet points:\n\n[text to summarize]",
+            "shortcut": "sum",
+            "usageCount": 5,
+            "lastUsedAt": 1704800000000,
+            "createdAt": 1704200000000,
+            "updatedAt": 1704200000000
+        },
+        {
+            "id": "mock-prompt-5",
+            "title": "Translate to Japanese",
+            "content": "Please translate the following text to Japanese:\n\n[text to translate]",
+            "shortcut": "ja",
+            "usageCount": 3,
+            "lastUsedAt": 1704600000000,
+            "createdAt": 1704300000000,
+            "updatedAt": 1704300000000
+        }
+    ],
+    "settings": {
+        "language": "auto",
+        "theme": "system",
+        "panelPosition": "right",
+        "panelAutoHide": false,
+        "sortBy": "usage"
+    }
+}
